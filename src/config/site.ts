@@ -131,8 +131,7 @@ export const siteConfig = {
       subItems: [
         { title: "세무기장 보수 기준", href: "/pricing#bookkeeping" },
         { title: "세금 신고대행 수수료", href: "/pricing#filing" },
-        { title: "상속 · 증여 · 양도 및 조세불복", href: "/pricing#consulting" },
-        { title: "맞춤 견적 문의", href: "http://pf.kakao.com/_nGpLb/chat", external: true }
+        { title: "상속 · 증여 · 양도 및 조세불복", href: "/pricing#consulting" }
       ]
     }
   ] as NavItem[],
