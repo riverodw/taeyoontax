@@ -68,6 +68,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/services/lodging-tax" className="hover:text-white transition">
+                  호스텔 · 숙박업
+                </Link>
+              </li>
+              <li>
                 <Link href="/services/inheritance-tax" className="hover:text-white transition">
                   상속 · 증여 · 양도
                 </Link>

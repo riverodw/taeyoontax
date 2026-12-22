@@ -108,7 +108,8 @@ export const siteConfig = {
         { title: "부동산 임대업 · 매매업", href: "/services/property-tax" },
         { title: "병원 · 동물병원", href: "/services/medical-tax" },
         { title: "식당 · 카페", href: "/services/restaurant-tax" },
-        { title: "학원 · 요가 · 필라테스", href: "/services/academy-tax" }
+        { title: "학원 · 요가 · 필라테스", href: "/services/academy-tax" },
+        { title: "호스텔 · 숙박업", href: "/services/lodging-tax" }
       ]
     },
     {
@@ -136,7 +137,7 @@ export const siteConfig = {
     }
   ] as NavItem[],
 
-  // 사업자 세무 업종별 특화 4대 분야
+  // 사업자 세무 업종별 특화 5대 분야
   businessTaxIndustries: [
     {
       id: "property-tax",
@@ -165,6 +166,13 @@ export const siteConfig = {
       badge: "교육 · 스튜디오 특화",
       summary: "면세 학원(2월 사업장현황신고)과 요가·필라테스 등 과세 학원(부가세 조기환급) 구분 관리 및 강사 인건비·현금영수증 대응",
       href: "/services/academy-tax"
+    },
+    {
+      id: "lodging-tax",
+      title: "호스텔 · 숙박업",
+      badge: "숙박 · 호스텔 특화",
+      summary: "국내·해외 OTA 플랫폼 매출 대사, 리모델링·객실 비품 부가세 조기환급, 관광숙박업 감면 및 인건비·현금영수증 관리",
+      href: "/services/lodging-tax"
     }
   ] as BusinessIndustryItem[],
 
@@ -174,10 +182,10 @@ export const siteConfig = {
       id: "business-tax",
       title: "사업자 세무",
       summary: "업종별 특화 절세 관리부터 법인 · 개인사업자 세무기장 및 신고대리까지",
-      desc: "부동산 임대·매매업, 병원·동물병원, 식당·카페, 학원·요가·필라테스 등 업종별 핵심 세무 리스크를 정밀 관리하고, 장부 기장대리·부가세·종합소득세·법인세 신고와 원천세·4대보험까지 체계적으로 지원합니다.",
+      desc: "부동산 임대·매매업, 병원·동물병원, 식당·카페, 학원·요가·필라테스, 호스텔·숙박업 등 업종별 핵심 세무 리스크를 정밀 관리하고, 장부 기장대리·부가세·종합소득세·법인세 신고와 원천세·4대보험까지 체계적으로 지원합니다.",
       href: "/services/business-tax",
       highlights: [
-        "부동산 임대업·매매업, 병원·동물병원, 식당·카페, 학원·요가·필라테스 업종별 특화 세무",
+        "부동산 임대업·매매업, 병원·동물병원, 식당·카페, 학원·요가·필라테스, 호스텔·숙박업 업종별 특화 세무",
         "법인 · 개인사업자 세무기장 및 원천세 · 4대보험 관리",
         "부가가치세 · 사업장현황신고 · 종합소득세 · 법인세 신고대리"
       ],
@@ -185,7 +193,8 @@ export const siteConfig = {
         { label: "부동산 임대업 · 매매업", href: "/services/property-tax" },
         { label: "병원 · 동물병원", href: "/services/medical-tax" },
         { label: "식당 · 카페", href: "/services/restaurant-tax" },
-        { label: "학원 · 요가 · 필라테스", href: "/services/academy-tax" }
+        { label: "학원 · 요가 · 필라테스", href: "/services/academy-tax" },
+        { label: "호스텔 · 숙박업", href: "/services/lodging-tax" }
       ],
       isSpecial: false
     },
